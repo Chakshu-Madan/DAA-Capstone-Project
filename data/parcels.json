@@ -1,0 +1,53 @@
+{
+    "vehicle_capacity": 20,
+    "parcels": [
+        {
+            "id": "P101",
+            "weight": 4,
+            "value": 90,
+            "deadline_hours": 5,
+            "priority": "High",
+            "location": "L1"
+        },
+        {
+            "id": "P102",
+            "weight": 7,
+            "value": 120,
+            "deadline_hours": 8,
+            "priority": "Medium",
+            "location": "L2"
+        },
+        {
+            "id": "P103",
+            "weight": 3,
+            "value": 70,
+            "deadline_hours": 3,
+            "priority": "High",
+            "location": "L3"
+        },
+        {
+            "id": "P104",
+            "weight": 6,
+            "value": 110,
+            "deadline_hours": 10,
+            "priority": "Low",
+            "location": "L4"
+        },
+        {
+            "id": "P105",
+            "weight": 5,
+            "value": 100,
+            "deadline_hours": 6,
+            "priority": "Medium",
+            "location": "L5"
+        },
+        {
+            "id": "P106",
+            "weight": 8,
+            "value": 150,
+            "deadline_hours": 4,
+            "priority": "High",
+            "location": "L2"
+        }
+    ]
+}
